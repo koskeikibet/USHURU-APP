@@ -39,7 +39,7 @@ fun LoginScreen(
     val backgroundBrush = Brush.verticalGradient(
         colors = listOf(
             Color(0xFF29A6F6),
-            Color(0xFF8B1C1C),
+            Color(0xFF4CBB17),
             Color(0xFF223F69)
         )
     )
@@ -66,7 +66,7 @@ fun LoginScreen(
                     .semantics { contentDescription = "App Logo" }
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.bg),
+                    painter = painterResource(id = R.drawable.dt),
                     contentDescription = null,
                     modifier = Modifier
                         .size(100.dp)
@@ -137,7 +137,7 @@ fun LoginScreen(
                     .height(50.dp),
                 colors = ButtonDefaults.buttonColors(
                     containerColor = Color.White,
-                    contentColor = Color(0xFF8B1C1C)
+                    contentColor = Color(0xFF000000)
                 ),
                 shape = MaterialTheme.shapes.medium
             ) {

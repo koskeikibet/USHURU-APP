@@ -30,12 +30,12 @@ data class FaqItem(
 fun FaqScreen(
     onBackClick: () -> Unit
 ) {
-    val primaryColor = Color(0xFF80152A)
+    val primaryColor = Color(0xFF4CBB17)
 
     val faqs = listOf(
-        FaqItem("What is Ushuru?", "Ushuru is a real estate service platform that enables property viewing, site visits, and more."),
+        FaqItem("What is Nation DT Sacco and Investment?", "Nation DT Sacco and Investment is a real estate service platform that enables property viewing, site visits, and more."),
         FaqItem("How can I book a site visit?", "You can book a site visit from the dashboard by selecting 'Book a Site Visit'."),
-        FaqItem("How do I become a member?", "Tap on 'Ushuru Membership Info' for full membership benefits and sign-up process.")
+        FaqItem("How do I become a member?", "Tap on 'Nation DT Sacco and Investment Membership Info' for full membership benefits and sign-up process.")
     )
 
     Scaffold(

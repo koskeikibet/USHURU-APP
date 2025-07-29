@@ -14,7 +14,7 @@ import com.ochieng.ushuru.R
 
 @Composable
 internal fun BottomBarContent() {
-    val maroonColor = Color(0xFF80152A)
+    val maroonColor = Color(0xFF4CBB17)
 
     Surface(
         modifier = Modifier.fillMaxWidth(),

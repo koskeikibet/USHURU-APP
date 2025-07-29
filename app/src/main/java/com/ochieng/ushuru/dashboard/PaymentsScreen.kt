@@ -26,7 +26,7 @@ data class Payment(
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun PaymentsScreen(onBackClick: () -> Unit) {
-    val primaryColor = Color(0xFF80152A)
+    val primaryColor = Color(0xFF4CBB17)
 
     var selectedTab by remember { mutableIntStateOf(0) }
     val tabs = listOf("Monthly", "Yearly", "Custom")

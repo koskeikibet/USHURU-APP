@@ -39,7 +39,7 @@ fun VisitorDashboardScreen(
 ) {
     val context = LocalContext.current
     WindowCompat.setDecorFitsSystemWindows((context as ComponentActivity).window, false)
-    val primaryColor = Color(0xFF80152A)
+    val primaryColor = Color(0xFF4CBB17)
 
     Scaffold(
         topBar = { },

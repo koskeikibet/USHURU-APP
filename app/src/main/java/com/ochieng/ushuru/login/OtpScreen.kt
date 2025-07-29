@@ -30,7 +30,7 @@ fun OtpScreen(
     val backgroundBrush = Brush.verticalGradient(
         colors = listOf(
             Color(0xFF29A6F6),
-            Color(0xFF8B1C1C),
+            Color(0xFF4CBB17),
             Color(0xFF223F69)
         )
     )
@@ -101,7 +101,7 @@ fun OtpScreen(
                 enabled = !isVerifying,
                 colors = ButtonDefaults.buttonColors(
                     containerColor = Color.White,
-                    contentColor = Color(0xFF8B1C1C)
+                    contentColor = Color(0xFF4CBB17)
                 ),
                 shape = MaterialTheme.shapes.medium,
                 modifier = Modifier

@@ -45,7 +45,7 @@ fun DashboardScreen(
         DashboardItemData(R.drawable.more, "My Properties"),
         DashboardItemData(R.drawable.deposit, "Payments"),
         DashboardItemData(R.drawable.loanproducts, "ShareHolding Details"),
-        DashboardItemData(R.drawable.viewing, "Property Viewing"),
+        DashboardItemData(R.drawable.viewing, "Ongoing Sales"),
         DashboardItemData(R.drawable.sitevisit, "Book a Site Visit"),
         DashboardItemData(R.drawable.faq, "FAQs"),
         DashboardItemData(R.drawable.member, "Membership Info"),
@@ -63,21 +63,21 @@ fun DashboardScreen(
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("Ushuru Dashboard", color = Color.White) },
-                colors = TopAppBarDefaults.topAppBarColors(containerColor = Color(0xFF80152A))
+                title = { Text("Nation Housing", color = Color.White) },
+                colors = TopAppBarDefaults.topAppBarColors(containerColor = Color(0xFF4CBB17))
             )
         },
         bottomBar = {
             BottomBarContent()
         },
-        containerColor = Color(0xFF80152A)
+        containerColor = Color(0xFF4CBB17)
     ) { innerPadding ->
 
         Column(
             modifier = Modifier
                 .fillMaxSize()
                 .padding(innerPadding)
-                .background(Color(0xFF80152A))
+                .background(Color(0xFF4CBB17))
         ) {
             Column(
                 modifier = Modifier

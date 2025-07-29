@@ -42,7 +42,7 @@ data class SiteVisit(
 fun SiteVisitingScreen(
     onBackClick: () -> Unit
 ) {
-    val primaryColor = Color(0xFF80152A)
+    val primaryColor = Color(0xFF4CBB17)
 
     val visits = listOf(
         SiteVisit(R.drawable.prop1, "Runda Mansion Tour", "May 10, 2025", "Runda, Nairobi"),

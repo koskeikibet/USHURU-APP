@@ -122,7 +122,7 @@ fun ProfileScreen(
             onClick = { onLogoutClick() },
             colors = ButtonDefaults.buttonColors(
                 containerColor = Color.White,
-                contentColor = Color(0xFF8B1C1C)
+                contentColor = Color(0xFF4CBB17)
             ),
             modifier = Modifier
                 .fillMaxWidth()

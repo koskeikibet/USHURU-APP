@@ -17,7 +17,7 @@ import androidx.compose.ui.unit.sp
 fun MembershipInfoScreen(
     onBackClick: () -> Unit
 ) {
-    val primaryColor = Color(0xFF80152A)
+    val primaryColor = Color(0xFF4CBB17)
 
     Scaffold(
         topBar = {

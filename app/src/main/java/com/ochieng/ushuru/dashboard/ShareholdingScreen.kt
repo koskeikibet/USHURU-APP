@@ -26,7 +26,7 @@ data class ShareholdingItem(
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ShareholdingScreen(onBackClick: () -> Unit) {
-    val primaryColor = Color(0xFF80152A)
+    val primaryColor = Color(0xFF4CBB17)
     var showMenuFor by remember { mutableStateOf<String?>(null) }
 
     val shareholders = remember {

@@ -32,7 +32,7 @@ data class Property(
 fun PropertyViewingScreen(
     onBackClick: () -> Unit
 ) {
-    val primaryColor = Color(0xFF80152A)
+    val primaryColor = Color(0xFF4CBB17)
 
     val properties = listOf(
         Property(R.drawable.prop1, "KSh 125,000,000", "4 Bedroom Townhouse in Runda", "Runda Evergreen Kitisuru", 4, 4, 3),
