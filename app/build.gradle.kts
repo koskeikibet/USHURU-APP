@@ -51,6 +51,7 @@ dependencies {
     implementation(libs.androidx.ui.graphics)
     implementation(libs.androidx.ui.tooling.preview)
     implementation(libs.androidx.material3)
+    implementation(libs.androidx.runtime.android)
     testImplementation(libs.junit)
     implementation("androidx.navigation:navigation-compose:2.7.3")
     androidTestImplementation(libs.androidx.junit)
